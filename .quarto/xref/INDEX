@@ -130,5 +130,8 @@
   },
   "movieblog/goodwillhunting/index.qmd": {
     "index.html": "c2d6e12c"
+  },
+  "projects/projects.qmd": {
+    "projects.html": "62c7134b"
   }
 }

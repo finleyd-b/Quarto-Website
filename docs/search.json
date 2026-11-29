@@ -67,7 +67,7 @@
     "href": "projects.html",
     "title": "Personal Projects",
     "section": "",
-    "text": "Project gallery for personal projects related to statistics and data visualization!\n\nBay-Tabase: 50 Years of San Francisco Bay Water Quality\n\n\n\n\nThis Shiny Application was created to display the San Francisco Bay’s water quality data from the United States Geological Survey long-term ecological time series. Click this link to view the app in an external tab."
+    "text": "Project gallery for personal projects related to statistics and data visualization!\n\nBay-Tabase: 50 Years of San Francisco Bay Water Quality\n\n\n\n\nThis Shiny Application was created to display the San Francisco Bay’s water quality data from the United States Geological Survey long-term ecological time series. Click this link to view the app in an external tab.\n\n\n\nAdapting Oregon’s MPA Management to Increasing Marine Heatwaves\n\n\nThis poster was created as part of a research project that examined how increasing marine heatwaves threaten the ecological integrity and long-term effectiveness of Oregon’s rocky intertidal Marine Protected Areas (MPAs). I proposed a climate-informed adaptive management approach incorporating enhanced ecological monitoring, climate refugia identification, and responsive conservation measures to strengthen ecosystem resilience."
   },
   {
     "objectID": "experience.html",
@@ -292,5 +292,12 @@
     "title": "Good Will Hunting",
     "section": "",
     "text": "No matching items"
+  },
+  {
+    "objectID": "projects/projects.html",
+    "href": "projects/projects.html",
+    "title": "Personal Projects",
+    "section": "",
+    "text": "Project gallery for personal projects related to statistics and data visualization!\n\nBay-Tabase: 50 Years of San Francisco Bay Water Quality\n\n\n\n\nThis Shiny Application was created to display the San Francisco Bay’s water quality data from the United States Geological Survey long-term ecological time series. Click this link to view the app in an external tab."
   }
 ]
